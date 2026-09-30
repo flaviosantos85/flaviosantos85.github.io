@@ -74,7 +74,7 @@ document.addEventListener('DOMContentLoaded',function(event){
 
     jQuery('.overlay-loader').remove();
 	// array with texts to type in typewriter
-	var dataText = [ "PHP DEVELOPER"];
+	var dataText = [ "PHP/NODE DEVELOPER"];
 	
 	// type one text in the typwriter
 	// keeps calling itself until the text is finished
